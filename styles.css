@@ -1,4 +1,3 @@
-/* Locally bundled Cairo font (weights 400-700) for strict offline use */
 @font-face {
   font-family: "Cairo";
   font-style: normal;
@@ -34,8 +33,6 @@
   --border-card: #dbe3ec;
 
   --ink-primary: #0f172a;
-  --ink-secondary: #334155;
-  --ink-muted: #64748b;
 
   --teal: #0f766e;
   --teal-deep: #0b534d;
@@ -89,7 +86,6 @@ body {
   overflow: hidden;
 }
 
-/* Right Executive Sidebar Panel */
 .card-header {
   position: relative;
   display: flex;
@@ -243,7 +239,6 @@ body {
   flex-shrink: 0;
 }
 
-/* Main White Content Area */
 .card-content {
   display: flex;
   flex-direction: column;
@@ -252,7 +247,6 @@ body {
   background-color: var(--bg-card);
 }
 
-/* Policy Box */
 .policy-box {
   background-color: var(--bg-policy);
   border: 1px solid var(--border-policy);
@@ -301,7 +295,6 @@ body {
   background-color: var(--teal);
 }
 
-/* Acknowledgement Form */
 .acknowledgement-form {
   margin-top: 12px;
 }
@@ -404,7 +397,6 @@ body {
   margin-inline-start: 3px;
 }
 
-/* Action Bar */
 .action-bar {
   margin-top: 14px;
   padding-top: 14px;
@@ -450,7 +442,6 @@ body {
   box-shadow: 0 0 0 3px var(--focus-ring);
 }
 
-/* إدراج */
 .btn-insert {
   background-color: #ffffff;
   border-color: var(--teal);
@@ -469,7 +460,6 @@ body {
   color: #ffffff;
 }
 
-/* حفظ */
 .btn-save {
   background-color: #e6f4f2;
   border-color: #b2dcd6;
@@ -482,7 +472,6 @@ body {
   color: var(--teal-active);
 }
 
-/* إرسال */
 .btn-submit {
   min-width: 128px;
   background-color: var(--teal);
@@ -504,7 +493,6 @@ body {
   transform: scaleX(-1);
 }
 
-/* Tablet & Mobile */
 @media (max-width: 860px) {
   .policy-card {
     grid-template-columns: 1fr;
